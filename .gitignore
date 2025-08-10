@@ -1,0 +1,25 @@
+# Secrets
+# APIキーは絶対に公開しない
+gemini_key.txt
+
+# Python
+# キャッシュファイルと仮想環境フォルダ
+__pycache__/
+*.pyc
+/hoiku/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*Zone.Identifier
+
+# Data files
+# 個人的なデータ（画像、JSON、バックアップなど）は無視する
+/input*
+/json*
+/photo*
+/backup/
+
+# IDE files
+.idea/
+.vscode/

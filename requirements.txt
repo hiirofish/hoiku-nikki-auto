@@ -1,0 +1,6 @@
+# Computer Vision
+opencv-python
+numpy
+
+# Google Gemini API
+google-generativeai
